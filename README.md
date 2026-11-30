@@ -42,3 +42,7 @@ Copyright (C) 2026, magnolia61 <richard.van.oosterhout@gmail.com>
 
 Licensed under the GNU Affero General Public License 3.0. The full text is in
 [LICENSE.txt](LICENSE.txt).
+
+---
+
+<sub>Powered by <a href="https://termius.com/"><img src="https://www.onvergetelijk.nl/sites/default/files/ozkimages/logospartners/termius.png" alt="Termius" height="14" align="absmiddle"></a>, the SSH client for teams we use to manage our servers. <a href="https://www.onvergetelijk.nl/overons/sponsoren">Our sponsors</a></sub>
